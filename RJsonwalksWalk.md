@@ -60,4 +60,4 @@ A full list of these values follows
 ```
 
 
-$walk->getSchemaPlaceTag(); 
+
