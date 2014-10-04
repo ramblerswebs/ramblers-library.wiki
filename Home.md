@@ -36,7 +36,7 @@ Ramblers Library contains a number of classes including the following
 * RJsonwalksWalks - this class contains the collection of walks retrieved from the JSON feed
 * RJsonwalksWalk - this class contains all the details of each walk. The system creates these objects with similar  properties to the JSON file. But it also creates some extra properties to make the data easier to display. A full description is required once the JSON feed is available. 
 * RJsonwalksLocation
-* <a href="/html/html.md">RHtml</a> - this class provides a number of helper functions
+* [RHtml] - this class provides a number of helper functions
 * RFeedhelper - will read and cache a walks feed.
 
 the walks and walk classes process the JSON walks feed and turn it into a collection of walk objects.
