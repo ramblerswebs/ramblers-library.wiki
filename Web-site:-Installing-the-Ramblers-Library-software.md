@@ -6,4 +6,6 @@ The following items need to be installed on a web site to enable this library to
 * Download this library (as a zip file) and install it.
 * Install a Ramblers plugin and enable it. This enables the above libraries to be accessed by Joomla. See https://github.com/ramblerswebs/ramblersplugin
 
+**NOTE**: the Ramblers Library software is designed to run under Joomla 3+ and will not run under Joomla 2.5.
+
 
