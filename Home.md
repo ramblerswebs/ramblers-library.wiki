@@ -8,10 +8,14 @@ This document describes one way of processing this data specifically within a Jo
 
 To process such a walks feed requires some custom PHP code. This could be implemented as a Joomla extension. However the method chosen is to use a standard extension called DirectPHP.
 DirectPHP allows PHP code to be included within an Article or a Custom HTML module and hence its output be displayed as part of the article or module. This means we don't have to worry about how to write Joomla extensions. Also additional information can be included in the articles of Custom Html Module. You are also able to customise the code to your requirements.
-If you install DirectPHP please remember to enable the plugin.
+
+[[Users: How to display walks on your web site]]
+[[Developers: How to add your own display formats]]
+
 
 ## Implementation
 
+If you install DirectPHP please remember to enable the plugin.
 A number of Library PHP files are required. These files are stored in a directory called ramblers in the Joomla root directory. 
 In addition to the above a Ramblers plugin is required which enables the above libraries to be accessed by Joomla.
 
