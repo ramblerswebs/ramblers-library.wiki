@@ -46,6 +46,8 @@ if you wish to clear the feed cache (to display the latest data) insert the foll
 This option should not be used on a regular basis as it would put a high load Ramblers web site. 
 Any page that accesses a feed with this option <b>MUST be password protected</b> in some way
 
+[[List of all the display formats that are available]]
+
 ## Include the output of a feed in a custom html module
 
 Create a Custom HTML module and include like that above within the module.
