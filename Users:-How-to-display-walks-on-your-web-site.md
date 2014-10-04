@@ -48,6 +48,19 @@ Any page that accesses a feed with this option <b>MUST be password protected</b>
 ## Include the output of a feed in a custom html module
 
 Create a Custom HTML module and include like that above within the module.
+
 The most suitable display class is RJsonwalksStdNextwalks
-You must also set the module option <b>Prepare Content</b>, this option is under the Options tag (J3) and it should be set to YES.
+
+```<?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+$rafeedurl ="http://dev.ramblers.org.uk/api/lbs/walks?groups=de02";
+$feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
+$display= new RJsonwalksStdNextwalks(); // code to display the walks in a particular format
+$feed->Display($display);  // display walks information
+?>
+```
+
+You must also set the module option **Prepare Content**, this option is under the Options tag (J3) and it should be set to **YES**.
+
 If this option is not set the code is displayed and not processed.
