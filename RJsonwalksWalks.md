@@ -18,4 +18,5 @@ where $sortorder is one of the following
 Example
 
 ```   walks->sort(RJsonwalksWalk::SORT_CONTACT, RJsonwalksWalk::SORT_TELEPHONE1, NULL);
-   $items = $walks->allWalks();```
+
+$items = $walks->allWalks();```
