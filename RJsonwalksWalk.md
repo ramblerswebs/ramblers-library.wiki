@@ -1,6 +1,6 @@
 The class holds the information about each walk, it has a number of public values that can be accessed directly.
 
-e.g. to sisplay the Group Name use
+e.g. to display the Group Name use
 ```
 echo $walk->$groupName;
 ```
