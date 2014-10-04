@@ -56,13 +56,4 @@ Please note that the names of classes are case sensitive. For instance RJsonwalk
 ##Custom Display Methods
 Custom display formats can be stored in a folder with the name of your group code. E.g. de02 for Derby & South Derbyshire group
 
-#Classes
-RHtml
-<h2>RHtml</h2>
-RHtml::addTableHeader($cols) where $cols is an array. Create the html code for a row of table header tags containing the data values $cols.
 
-RHtml::addTableRow($cols) where $cols is an array. Create the html code for a row of table tags containing the data values $cols.
-
-for example 
-```      echo RHtml::addTableHeader(array("Date", "Meet", "Start", "Title", "Distance", "Grade", "Leader"));
-  ```
