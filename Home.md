@@ -15,7 +15,7 @@ If you install DirectPHP please remember to enable the plugin.
 A number of Library PHP files are required. These files are stored in a directory called ramblers in the Joomla root directory. 
 In addition to the above a Ramblers plugin is required which enables the above libraries to be accessed by Joomla.
 
-The master code for these are stored on https://github.com/ramblerswebs/ramblerslibrary 
+The master code for these are stored on https://github.com/ramblerswebs/ramblers-library 
 
 ##File structure
 
@@ -29,15 +29,15 @@ Under the ramblers folder are the following
 * users - some test classes to access users membership data
 * sql - some classes to query the sql databases
 
-The files that are required are 
 
 Ramblers Library contains a number of classes including the following 
 
-* RJsonwalksWalks - this class contains the collection of walks retrieved from the JSON feed
-* RJsonwalksWalk - this class contains all the details of each walk. The system creates these objects with similar  properties to the JSON file. But it also creates some extra properties to make the data easier to display. A full description is required once the JSON feed is available. 
-* RJsonwalksLocation
+* [[RJsonwalksFeed]] - this is the main class to read and display a walks feed (using the specified display class)
+* [[RJsonwalksWalks]] - this class contains the collection of walks retrieved from the JSON feed
+* [[RJsonwalksWalk]] - this class contains all the details of each walk. The system creates these objects with similar  properties to the JSON file. But it also creates some extra properties to make the data easier to display. A full description is required once the JSON feed is available. 
+* [[RJsonwalksLocation]]
 * [[RHtml]] - this class provides a number of helper functions
-* RFeedhelper - will read and cache a walks feed.
+* [[RFeedhelper] - will read and cache a walks feed.
 
 the walks and walk classes process the JSON walks feed and turn it into a collection of walk objects.
 Please note that the names of classes are case sensitive. For instance RJsonwalksWalks must have the R, J and the W in uppercase , with the rest in lower case.
