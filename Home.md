@@ -29,19 +29,7 @@ Under the ramblers folder are the following
 * users - some test classes to access users membership data
 * sql - some classes to query the sql databases
 
-
-Ramblers Library contains a number of classes including the following 
-
-* [[RJsonwalksFeed]] - this is the main class to read and display a walks feed (using the specified display class)
-* [[RJsonwalksWalks]] - this class contains the collection of walks retrieved from the JSON feed
-* [[RJsonwalksWalk]] - this class contains all the details of each walk. The system creates these objects with similar  properties to the JSON file. But it also creates some extra properties to make the data easier to display. A full description is required once the JSON feed is available. 
-* [[RJsonwalksLocation]]
-* [[RHtml]] - this class provides a number of helper functions
-* [[RFeedhelper] - will read and cache a walks feed.
-
-the walks and walk classes process the JSON walks feed and turn it into a collection of walk objects.
-Please note that the names of classes are case sensitive. For instance RJsonwalksWalks must have the R, J and the W in uppercase , with the rest in lower case.
-How to invoke a feed and display your walks in an article
+## How to invoke a feed and display your walks in an article
 Include PHP code, based on the following, in some position within your article.
 Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can the select one or more display formats, 
 
@@ -92,6 +80,18 @@ Create a Custom HTML module and include like that above within the module.
 The most suitable display class is RJsonwalksStdNextwalks
 You must also set the module option <b>Prepare Content</b>, this option is under the Options tag (J3) and it should be set to YES.
 If this option is not set the code is displayed and not processed.
+Ramblers Library contains a number of classes including the following 
+
+* [[RJsonwalksFeed]] - this is the main class to read and display a walks feed (using the specified display class)
+* [[RJsonwalksWalks]] - this class contains the collection of walks retrieved from the JSON feed
+* [[RJsonwalksWalk]] - this class contains all the details of each walk. The system creates these objects with similar  properties to the JSON file. But it also creates some extra properties to make the data easier to display. A full description is required once the JSON feed is available. 
+* [[RJsonwalksLocation]]
+* [[RHtml]] - this class provides a number of helper functions
+* [[RFeedhelper] - will read and cache a walks feed.
+
+the walks and walk classes process the JSON walks feed and turn it into a collection of walk objects.
+Please note that the names of classes are case sensitive. For instance RJsonwalksWalks must have the R, J and the W in uppercase , with the rest in lower case.
+
 
 ## Standard Display methods
 These are all stored in a sub folder called ramblers/jsonwalks/std
