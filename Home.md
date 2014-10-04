@@ -16,13 +16,7 @@ DirectPHP allows PHP code to be included within an Article or a Custom HTML modu
 [[Developers: How to add your own display formats]]
 
 
-## Implementation
 
-If you install DirectPHP please remember to enable the plugin.
-A number of Library PHP files are required. These files are stored in a directory called ramblers in the Joomla root directory. 
-In addition to the above a Ramblers plugin is required which enables the above libraries to be accessed by Joomla.
-
-The master code for these are stored on https://github.com/ramblerswebs/ramblers-library 
 
 
 
