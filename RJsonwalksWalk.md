@@ -1,10 +1,10 @@
-The class holds the information about each walk, it has a number of public values that can be accessed directly.
+The class holds the information about each walk, it has a number of public properties that can be accessed directly.
 
 e.g. to display the Group Name use
 ```
 echo $walk->$groupName;
 ```
-A full list of these values follows
+A full list of these properties follows
 
 ```
     
