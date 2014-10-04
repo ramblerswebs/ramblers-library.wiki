@@ -14,21 +14,3 @@ DirectPHP allows PHP code to be included within an Article or a Custom HTML modu
 [[Web site: Installing the Ramblers Library software]]
 
 [[Developers: How to add your own display formats]]
-
-
-
-
-
-
-
-Ramblers Library contains a number of classes including the following 
-
-* [[RJsonwalksFeed]] - this is the main class to read and display a walks feed (using the specified display class)
-* [[RJsonwalksWalks]] - this class contains the collection of walks retrieved from the JSON feed
-* [[RJsonwalksWalk]] - this class contains all the details of each walk. The system creates these objects with similar  properties to the JSON file. But it also creates some extra properties to make the data easier to display. A full description is required once the JSON feed is available. 
-* [[RJsonwalksLocation]]
-* [[RHtml]] - this class provides a number of helper functions
-* [[RFeedhelper] - will read and cache a walks feed.
-
-the walks and walk classes process the JSON walks feed and turn it into a collection of walk objects.
-Please note that the names of classes are case sensitive. For instance RJsonwalksWalks must have the R, J and the W in uppercase , with the rest in lower case.
