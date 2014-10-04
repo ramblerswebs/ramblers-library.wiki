@@ -2,7 +2,8 @@
 
 All you need do is include PHP code, based on the following, in some position within your article.
 
-```<?php
+```
+<?php
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 $rafeedurl ="http://dev.ramblers.org.uk/api/lbs/walks?groups=de02";
@@ -51,7 +52,8 @@ Create a Custom HTML module and include like that above within the module.
 
 The most suitable display class is RJsonwalksStdNextwalks
 
-```<?php
+```
+<?php
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 $rafeedurl ="http://dev.ramblers.org.uk/api/lbs/walks?groups=de02";
