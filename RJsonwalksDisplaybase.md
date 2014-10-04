@@ -8,11 +8,6 @@ abstract class RJsonwalksDisplaybase  {
 
 Any walks display classes should look like the following. 
 
-It must define the function DisplayWalks($walks)
-
-RJsonwalksStdNextwalks defines that name of the class and where it is stored. The class can define its own internal variables, $no
-
-It can also define additional functions, noWalks($no).
 
 ```
 class RJsonwalksStdNextwalks extends RJsonwalksDisplaybase {
@@ -27,3 +22,9 @@ class RJsonwalksStdNextwalks extends RJsonwalksDisplaybase {
     }
 }
 ```
+
+It must define the function DisplayWalks($walks)
+
+RJsonwalksStdNextwalks defines that name of the class and where it is stored. The class can define its own internal variables, $no
+
+It can also define additional functions, noWalks($no).
