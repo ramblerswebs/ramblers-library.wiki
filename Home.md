@@ -62,7 +62,8 @@ $display=new RJsonwalksStdWalkscount();
 $feed->Display($display);  // display walks information a second time
 $display= new RJsonwalksStdListleaders();
 $feed->Display($display);  // display walks information a third time
-?>```
+?>
+```
 
 ### Notes on above code
 
