@@ -7,24 +7,25 @@ echo $walk->$groupName;
 A full list of these values follows
 
 ```
+    
     public $id;       // database ID of walk
-    public $status;
+    public $status;  // wether the walk is published, cancelled etc
     // admin
-    public $groupCode;       // database ID of walk
-    public $groupName;       // database ID of walk
+    public $groupCode;       // group code e.g. SR01
+    public $groupName;       // the group name e.g. Derby & South Derbyshire
     public $updateDate;       // date of the walk as a datettime object
     public $createDate;       // date of the walk as a datettime object
-    public $cancellationReason;
+    public $cancellationReason; // text reason walk cancelled
     // basic walk details
     public $walkDate;       // date of the walk as a datettime object
-    Public $dayofweek;
-    public $day;
-    public $month;
+    Public $dayofweek; // day of the week as text
+    public $day; // the day number as text
+    public $month; // the month as text
     public $title;          // title of the walk
     public $description;    // description of walk
-    public $additionalNotes;
+    public $additionalNotes; // the additional notes field as text
     public $detailsPageUrl; // url to access the ramblers.org.uk page for this walk
-    public $isLinear;
+    public $isLinear; // true if walk has a finishing place otherwis false
     // contact
     public $isLeader;       // is the contact info for the leader of the walk
     public $contactName;    // contact name
@@ -32,7 +33,7 @@ A full list of these values follows
     public $telephone1;     // first telephone number of contact
     public $telephone2;     // second telephone number of contact
     // meeting place
-    public $hasMeetPlace;
+    public $hasMeetPlace; // true or false
     public $meetTime;
     public $meetPlaceExact;
     public $meetLocation;
