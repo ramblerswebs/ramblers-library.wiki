@@ -24,17 +24,7 @@ In addition to the above a Ramblers plugin is required which enables the above l
 
 The master code for these are stored on https://github.com/ramblerswebs/ramblers-library 
 
-##File structure
 
-Under the ramblers folder are the following
-* jsonwalks - containing classes relevant to the json walks feed
-* jsonwalks/std - containing classes to display walks in some sample/standard ways
-* json/code - where code is the code for a group or area. e.g. de02 holds ways of displaying walks for Derby & South Derbyshire group
-
-* html - classes to help produce html tags
-* feedhelper - classes to read and cache a walks feed 
-* users - some test classes to access users membership data
-* sql - some classes to query the sql databases
 
 
 Ramblers Library contains a number of classes including the following 
@@ -48,12 +38,3 @@ Ramblers Library contains a number of classes including the following
 
 the walks and walk classes process the JSON walks feed and turn it into a collection of walk objects.
 Please note that the names of classes are case sensitive. For instance RJsonwalksWalks must have the R, J and the W in uppercase , with the rest in lower case.
-
-
-
-
-
-##Custom Display Methods
-Custom display formats can be stored in a folder with the name of your group code. E.g. de02 for Derby & South Derbyshire group
-
-
