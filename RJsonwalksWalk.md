@@ -58,3 +58,6 @@ A full list of these values follows
     public $eventTag;
 
 ```
+
+
+$walk->getSchemaPlaceTag(); 
