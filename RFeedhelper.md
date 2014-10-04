@@ -1,0 +1,1 @@
+This class is used internally to read and cache a feed.
