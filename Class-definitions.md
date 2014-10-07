@@ -1,3 +1,6 @@
+Joomla uses a strict naming convertion for classes. The name of the class tells you where the class is stored. For this library class names are of the form
+* RJsonwalksStdSimplelist (R Jsonwalks Std Simplelist) is stored in the  ramblers/jsonwalks/std/simplelist.php file/folder
+
 Ramblers Library contains a number of classes including the following 
 
 * [[RJsonwalksFeed]] - this is the main class to read and display a walks feed (using the specified display class)
