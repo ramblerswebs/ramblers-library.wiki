@@ -4,8 +4,8 @@ All you need do is include PHP code, based on the following, in some position wi
 
 ```
 <?php
-error_reporting(E_ALL);
-ini_set('display_errors', 1);
+//error_reporting(E_ALL);
+//ini_set('display_errors', 1);
 $rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
 $display= new RJsonwalksStdSimplelist(); // code to display the walks in a particular format
@@ -21,23 +21,22 @@ $feed->Display($display);  // display walks information a third time
 
 ### Notes on above code
 
-Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can then select one or more display formats, 
+Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can then select one or more display formats. Here we have used three different ways of displaying the walks information.
 
-1 RjsonwalksStdSimplelist, 
+1 RjsonwalksStdSimplelist, - to list the walks
 
-2 RjsonwalksStdWalkscount, 
+2 RjsonwalksStdWalkscount, to list the number of walks
 
-3 RjsonwalksStdListleaders to display the data in particular formats.
+3 RjsonwalksStdListleaders - to list the leaders
 
-Use these statements to get error reporting while you are testing your code.
+If you get errors the use these statements to get error reporting while you are testing your code.
 ``` 
 error_reporting(E_ALL);  // comment out once your script is working
 ini_set('display_errors', 1);  // comment out once your script is working
 ```
 
-* $rafeedurl - set the url of the JSON feed that you wish to display
+* $rafeedurl - set the url of the JSON walks feed that you wish to display
 * RJsonwalksStdSimplelist(); is one of a set of standard codes to display your walks in a specific format. 
-* RJsonwalksStdSimplelist (R Jsonwalks Std Simplelist) is stored in the  ramblers/jsonwalks/std/simplelist.php file/folder
 * $feed->Display($display); - this statement actions the displays the walks in your defined format
 * another two display formats are then used to display the walks information a second and third time.
 
