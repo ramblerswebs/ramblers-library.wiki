@@ -29,16 +29,16 @@ Note the code uses a class called  RjsonwalksFeed to read the json walks feed an
 
 3 RjsonwalksStdListleaders - to list the leaders
 
-If you get errors the use these statements to get error reporting while you are testing your code.
-``` 
-error_reporting(E_ALL);  // comment out once your script is working
-ini_set('display_errors', 1);  // comment out once your script is working
-```
-
 * $rafeedurl - set the url of the JSON walks feed that you wish to display
 * RJsonwalksStdSimplelist(); is one of a set of standard codes to display your walks in a specific format. 
 * $feed->Display($display); - this statement actions the displays the walks in your defined format
 * another two display formats are then used to display the walks information a second and third time.
+
+If you get errors then use these statements to get error reporting while you are testing your code.
+``` 
+error_reporting(E_ALL);  // comment out once your script is working
+ini_set('display_errors', 1);  // comment out once your script is working
+```
 
 ### Notes 
 if you wish to clear the feed cache (to display the latest data) insert the following line  
