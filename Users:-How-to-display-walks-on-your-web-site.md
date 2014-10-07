@@ -6,7 +6,7 @@ All you need do is include PHP code, based on the following, in some position wi
 <?php
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
-$rafeedurl ="http://dev.ramblers.org.uk/api/lbs/walks?groups=de02";
+$rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
 $display= new RJsonwalksStdSimplelist(); // code to display the walks in a particular format
 $feed->Display($display);  // display walks information
