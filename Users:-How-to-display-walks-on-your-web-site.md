@@ -10,8 +10,10 @@ $rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
 $display= new RJsonwalksStdSimplelist(); // code to display the walks in a particular format
 $feed->Display($display);  // display walks information
+
 $display=new RJsonwalksStdWalkscount();
 $feed->Display($display);  // display walks information a second time
+
 $display= new RJsonwalksStdListleaders();
 $feed->Display($display);  // display walks information a third time
 ?>
