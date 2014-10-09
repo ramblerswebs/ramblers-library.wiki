@@ -50,7 +50,7 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 *    $feed->noWalks($no) - remove any walks above this number
 
 ```
-
+   $feed=new RJsonwalksFeed($rafeedurl);
    $feed->setNewWalks(10);
    $feed->filterGroups(array("de01","de02"));
    $feed->filterDayofweek(array("Saturday","Sunday")); 
