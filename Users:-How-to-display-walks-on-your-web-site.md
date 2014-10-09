@@ -57,13 +57,9 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
    $feed->noWalks(5);
 ```
 
-if you wish to clear the feed cache (to display the latest data) insert the following line  
-``` $feed->clearCache(); ```
-
-This option should not be used on a regular basis as it would put a high load Ramblers web site. 
-Any page that accesses a feed with this option <b>MUST be password protected</b> in some way
-
 [[List of all the display formats that are available]]
+
+[[Ensuring the most up to date information is being displayed]]
 
 ## Include the output of a feed in a custom html module
 
