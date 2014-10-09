@@ -44,10 +44,10 @@ ini_set('display_errors', 1);  // comment out once your script is working
 
 Once the new RJsonwalksFeed class object has been created there are a number of actions that can be taken on the whole feed.
 
-   $feed->setNewWalks($days) - sets a flag to say how old a walk can be to displayed as New
-   $feed->filterGroups($groups) - removes any walks for groups not in the list
-   $feed->filterDayofweek($days) - removes any walks held on days not in the list
-   $feed->noWalks($no) - remove any walks above this number
+*    $feed->setNewWalks($days) - sets a flag to say how old a walk can be to displayed as New
+*    $feed->filterGroups($groups) - removes any walks for groups not in the list
+*    $feed->filterDayofweek($days) - removes any walks held on days not in the list
+*    $feed->noWalks($no) - remove any walks above this number
 
 ```
 
