@@ -1,5 +1,7 @@
 ## Implementation
 
+**NOTE**: the Ramblers Library software is designed to run under Joomla 3+ and will not run under Joomla 2.5.
+
 The following items need to be installed on a web site to enable this library to display walks feeds
 
 * Install DirectPHP and enable the plugin.
@@ -7,6 +9,6 @@ The following items need to be installed on a web site to enable this library to
 * Install our Ramblers plugin and enable it. This enables the above libraries to be accessed by Joomla. See https://github.com/ramblerswebs/ramblersplugin
 * You should now be able to add code to your articles and Custom HTML modules to display walks information
 
-**NOTE**: the Ramblers Library software is designed to run under Joomla 3+ and will not run under Joomla 2.5.
+
 
 
