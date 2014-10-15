@@ -38,14 +38,14 @@ Note the code uses a class called  RjsonwalksFeed to read the json walks feed an
 * $feed->Display($display); - this statement actions the displays the walks in your defined format
 * another two display formats are then used to display the walks information a second and third time.
 
-If you get errors then use these statements to get error reporting while you are testing your code.
 
-[[List of all the display formats that are available]]
+If you get errors then use these statements to get error reporting while you are testing your code.
 
 ``` 
 error_reporting(E_ALL);  // comment out once your script is working
 ini_set('display_errors', 1);  // comment out once your script is working
 ```
+[[List of all the display formats that are available]]
 
 ### Notes 
 
