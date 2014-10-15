@@ -64,9 +64,9 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 
 ## Include the output of a feed in a custom html module
 
-Create a Custom HTML module and include like that above within the module.
+To list walks in a Custom HTML module you include code simialar to the above within the module.
 
-The most suitable display class is RJsonwalksStdNextwalks
+The most suitable display class is RJsonwalksStdNextwalks, including code based on that below will list brief details of eadh walk.
 
 ```
 <?php
