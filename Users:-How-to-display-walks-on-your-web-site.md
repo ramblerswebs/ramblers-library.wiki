@@ -18,7 +18,10 @@ $display= new RJsonwalksStdListleaders();
 $feed->Display($display);  // display walks information a third time
 ?>
 ```
-**Please note** that if you copy any example code from this wiki to an article or module then you MUST paste it in as plain text. Otherwise you will copy in some formatting tags which will mean your walks are not displayed correctly. An easy way to do this is to paste the text into Notepad or equivalent, and then copy and paste it from there. Alternatively retype the statements.
+**Please note** that if you copy any example code from this wiki to an article or module then you MUST paste it in as plain text. Otherwise you will copy in some formatting tags which will mean your walks are not displayed correctly. There are some ways of doing this
+* paste the text into Notepad or equivalent, and then copy and paste it from there
+* paste the text in using the Joomla/JCE Paste as text option
+* alternatively retype the statements.
 
 ### Notes on above code
 
