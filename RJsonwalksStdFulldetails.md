@@ -13,6 +13,6 @@ $display->localGradeTarget = "_parent";- the Html <a> target for the above url
 
 The following two options are usefull if you want to use a CSS file to alter the presentation of the walks.
 
-$display->setWalksClass("class") - set the <div> class for the overall collection of walks
+$display->setWalksClass("class") - set the ```<div>``` class for the overall collection of walks
 
-$display->setWalkClass("class") - set the <div> class for each walk
+$display->setWalkClass("class") - set the ````<div>```` class for each walk
