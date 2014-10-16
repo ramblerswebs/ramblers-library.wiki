@@ -4,17 +4,23 @@ This display option displays walks in an "accordian" list. Brief details of each
 Specify a url that describes the National Grading structure
 `$display->nationalGradeHelp = "http://somewhere.com/grades.html";` 
  
-`$display->localGradeHelp = "http://somewhere.com/grades.html";` -specify a url that describes the local Group's Grading structure
+Specify a url that describes the local Group's Grading structure
+`$display->localGradeHelp = "http://somewhere.com/grades.html";` 
 
-`$display->nationalGradeTarget = "_parent";` - the Html `<a>` target for the above url 
+The Html `<a>` target for the above url
+`$display->nationalGradeTarget = "_parent";`  
 
-`$display->localGradeTarget = "_parent";` - the Html `<a>` target for the above url 
+The Html `<a>` target for the above url
+`$display->localGradeTarget = "_parent";` 
 
 
-The following two options are usefull if you want to use a CSS file to alter the presentation of the walks.
+The following two options are useful if you want to use a CSS file to alter the presentation of the walks.
 
-$display->setWalksClass("class") - set the `<div>` class for the overall collection of walks
+Set the `<div>` class for the overall collection of walks
+`$display->setWalksClass("class");` 
 
-$display->setWalkClass("class") - set the `<div>` class for each walk
+Set the `<div>` class for each walk
+`$display->setWalkClass("class"); `
 
-`$display->popupLink = true;` - true or false, should maps be displayed in a popup window or a normal window/tab
+Should maps be displayed in a popup window or a normal 
+`$display->popupLink = true;` - true or false, window/tab
