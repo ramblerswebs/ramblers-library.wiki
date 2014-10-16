@@ -2,9 +2,9 @@ This display option displays walks in an "accordian" list. Brief details of each
 
 Options
 
-$display->nationalGradeHelp = "http:somewhere.com/grades.html"; -specify a url that describes the National Grading structure
+$display->nationalGradeHelp = "http://somewhere.com/grades.html"; -specify a url that describes the National Grading structure
  
-$display->localGradeHelp = "http:somewhere.com/grades.html"; -specify a url that describes the local Group's Grading structure
+$display->localGradeHelp = "http://somewhere.com/grades.html"; -specify a url that describes the local Group's Grading structure
 
 $display->nationalGradeTarget = "_parent"; - the Html <a> target for the above url 
 
