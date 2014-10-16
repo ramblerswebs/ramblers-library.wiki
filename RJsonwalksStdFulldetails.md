@@ -2,11 +2,17 @@ This display option displays walks in an "accordian" list. Brief details of each
 
 Options
 
-$display->setWalksClass("class") 
-$display->setWalkClass("class") 
-$display->nationalGradeHelp = "";
-$display->localGradeHelp = "";
-$display->nationalGradeTarget = "_parent";
-$display->localGradeTarget = "_parent";
-$display->popupLink = true;
+$display->nationalGradeHelp = "http:somewhere.com/grades.html"; -specify a url that describes the National Grading structure
+ 
+$display->localGradeHelp = "http:somewhere.com/grades.html"; -specify a url that describes the local Group's Grading structure
 
+$display->nationalGradeTarget = "_parent"; - the Html <a> target for the above url 
+
+$display->localGradeTarget = "_parent";- the Html <a> target for the above url 
+
+
+The following two options are usefull if you want to use a CSS file to alter the presentation of the walks.
+
+$display->setWalksClass("class") - set the <div> class for the overall collection of walks
+
+$display->setWalkClass("class") - set the <div> class for each walk
