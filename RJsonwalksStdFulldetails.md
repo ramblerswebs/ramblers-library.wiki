@@ -1,8 +1,8 @@
 This display option displays walks in an "accordian" list. Brief details of each walk are listed. The user can click on a walk and an "accordian" drop down is displayed with the full walk details.
 
 ## Syntax
-
-`$display->nationalGradeHelp = "http://somewhere.com/grades.html";` -specify a url that describes the National Grading structure
+Specify a url that describes the National Grading structure
+`$display->nationalGradeHelp = "http://somewhere.com/grades.html";` 
  
 `$display->localGradeHelp = "http://somewhere.com/grades.html";` -specify a url that describes the local Group's Grading structure
 
