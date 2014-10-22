@@ -18,8 +18,8 @@ This class contains this data.
 
 The meaning of this field varies depending on the type of place
 
-**Meeting Place** - false impies the place should not be displayed to the public
+**Meeting Place** - false implies the place should not be displayed to the public
 
-**Starting Place** - false implies that the location is the Rough area of where the walk will be. In this case the start time and postcode should not be displayed. Any location on a map should indicate an area rather than a point
+**Starting Place** - false implies that the location is the 'Rough area' of where the walk will be. In this case the start time and postcode should not be displayed. Any location on a map should indicate an area rather than a point
 
 **Finishing Place** - false - no idea what this means
