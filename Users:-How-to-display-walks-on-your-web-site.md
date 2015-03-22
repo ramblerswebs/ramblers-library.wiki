@@ -1,3 +1,10 @@
+You can add any of our display formats into articles or modules
+
+It is normal to use the RJsonwalksStdNextwalks in a module to give a similar dispaly as the old RSS feed.
+
+Other display methods are more suitable for use in an article.
+You can display your walks in a various ways, tables, lists, accordian, and maps.
+
 ## How to invoke a feed and display your walks in an article
 
 All you need do is include PHP code, based on the following, in some position within your article.
@@ -81,7 +88,7 @@ The most suitable display class is RJsonwalksStdNextwalks, including code based 
 <?php
 //error_reporting(E_ALL);
 //ini_set('display_errors', 1);
-$rafeedurl ="http://dev.ramblers.org.uk/api/lbs/walks?groups=de02";
+$rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
 $feed->setNewWalks(10); // new is up to 10 days
 $feed->noWalks(5); // set number of walks
