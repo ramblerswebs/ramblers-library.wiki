@@ -17,8 +17,11 @@ Joomla has a strict naming convention for classes and the names of classes are c
 For instance RJsonwalksWalks must have the R, J and the W in uppercase , with the rest in lower case.
 
 The name RJsonwalksWalks defines the folder the class is stored in ramblers/jsonwalks/walks.php
+
 R is converted to Ramblers
-Jsonwalks is jsonwalks becasue of the uppercase J
+
+Jsonwalks is jsonwalks because of the uppercase J
+
 and Walks is walks.php because it has an uppercase W and is a php file as it is the last part of the name
 
 
