@@ -19,7 +19,7 @@ Using these methods has a number of advantages such as
 
 ## Further information
 
-[[Users: How to display walks on your web site]]
+**[[Users: How to display walks on your web site]]**
 
 [[Web site: Installing the Ramblers Library software]]
 
