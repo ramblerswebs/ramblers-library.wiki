@@ -55,6 +55,7 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 *    $feed->filterGroups($groups) - removes any walks for groups not in the list
 *    $feed->filterDayofweek($days) - removes any walks held on days not in the list
 *    $feed->noWalks($no) - remove any walks above this number, the oldest walks are removed
+*    $feed->filterStrands("strand"); - remove any walks that are not in this strand
 
 ```
    $feed=new RJsonwalksFeed($rafeedurl);
@@ -62,6 +63,8 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
    $feed->filterGroups(array("de01","de02"));
    $feed->filterDayofweek(array("Saturday","Sunday")); 
    $feed->noWalks(5);
+   $feed->filterStrands("changed since first published"); 
+
 ```
 
 [[List of all the display formats that are available]]
