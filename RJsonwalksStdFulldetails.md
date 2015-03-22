@@ -27,7 +27,3 @@ Set the `<div>` class for the overall collection of walks
 Set the `<div>` class for each walk
 
 `$display->setWalkClass("class"); `
-
-Should maps be displayed in a popup window or a normal 
-
-`$display->popupLink = true;` - true or false, window/tab
