@@ -75,19 +75,21 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 
 To list walks in a Custom HTML module you include code simialar to the above within the module.
 
-The most suitable display class is RJsonwalksStdNextwalks, including code based on that below will list brief details of eadh walk.
+The most suitable display class is RJsonwalksStdNextwalks, including code based on that below will list brief details of each walk.
 
 ```
 <?php
-error_reporting(E_ALL);
-ini_set('display_errors', 1);
+//error_reporting(E_ALL);
+//ini_set('display_errors', 1);
 $rafeedurl ="http://dev.ramblers.org.uk/api/lbs/walks?groups=de02";
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
+$feed->setNewWalks(10); // new is up to 10 days
+$feed->noWalks(5); // set number of walks
 $display= new RJsonwalksStdNextwalks(); // code to display the walks in a particular format
 $feed->Display($display);  // display walks information
 ?>
 ```
 
-You must also set the module option **Prepare Content**, this option is under the Options tag (J3) and it should be set to **YES**.
+**Note:** You must also set the module option **Prepare Content**, this option is under the Options tag (J3) and it should be set to **YES**.
 
 If this option is not set the code is displayed and not processed.
