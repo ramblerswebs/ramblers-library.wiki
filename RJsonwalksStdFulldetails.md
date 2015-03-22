@@ -3,14 +3,13 @@ This display option displays walks in an "accordian" list. Brief details of each
 **Example**
 ```
 <?php
-error_reporting(E_ALL);
-ini_set('display_errors', 1);
+//error_reporting(E_ALL);
+//ini_set('display_errors', 1);
 $rafeedurl ='http://www.ramblers.org.uk/api/lbs/walks?groups=de02';
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
-// $feed->filterStrands("changed since first published");
 $display=new RJsonwalksStdFulldetails();
 $display->localGradeHelp="http://www.derbyramblers.org.uk/walks-leader/ra-walk-grades.html";
-//$display->nationalGradeHelp="http://www.derbyramblers.org.uk/walks-leader/ra-walk-grades.html";
+$display->nationalGradeHelp="http://www.derbyramblers.org.uk/walks-leader/ra-walk-grades.html";
 $feed->Display($display);  // display walks information
 ?>
 ```
