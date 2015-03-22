@@ -27,11 +27,11 @@ $feed->Display($display);  // display walks information a third time
 
 Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can then select one or more display formats. Here we have used three different ways of displaying the walks information.
 
-1 RjsonwalksStdSimplelist, - to list the walks
+1 `RjsonwalksStdSimplelist `- to list the walks
 
-2 RjsonwalksStdWalkscount, to list the number of walks
+2 `RjsonwalksStdWalkscount `- to list the number of walks
 
-3 RjsonwalksStdListleaders - to list the leaders
+3 `RjsonwalksStdListleaders `- to list the leaders
 
 * $rafeedurl - set the url of the JSON walks feed that you wish to display
 * RJsonwalksStdSimplelist(); is one of a set of standard codes to display your walks in a specific format. 
