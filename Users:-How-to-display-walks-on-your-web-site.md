@@ -76,9 +76,9 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 
 ```
 
-[[List of all the display formats that are available]]
+**[[List of all the display formats that are available]]**
 
-[[Ensuring the most up to date information is being displayed]]
+**[[Ensuring the most up to date information is being displayed]]**
 
 ## Include the output of a feed in a custom html module
 
