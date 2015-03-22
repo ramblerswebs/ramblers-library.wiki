@@ -11,7 +11,7 @@ $rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";`
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
 $display= new RJsonwalksStdWalktable(); // code to display the walks in a particular format
 $display->setTableClass("pantone7474white"); // optional statement to set table colour
-$display->addGroupName=true; // optiona' statement to add Group name
+$display->addGroupName=true; // optional statement to add Group name
 $feed->Display($display);  // display walks information
 ?>
 ```
@@ -19,6 +19,14 @@ The following option statements can be added in a similar way to the above
 
 $display->setTableClass("display class"); display class to set the table format/header. It can be of the format
 pantonexxxx or pantonexxxxwhite where xxxx is a Ramblers pantone number e.g. 7474
-The first fotm displays black text and the second display white text in the table header
+The first form displays black text and the second displays white text in the table header
 
-$display->addGroupName=true;  (or false)
+$display->addGroupName=true;  (or false) If true this statement causes the Group Name to be added to the table contents.
+
+$display->link=true; (or false) If true a link from the walk's title is set up to go to the appropriate Walks Finder dislay of the walk.
+
+**Advanced options**
+
+$display->setTableClass("class");  This can be used if you wish to set up your own css style sheet to format the table. Class is your own class name for the table <div>, normally blank.
+
+$display->setWalkClass("class");  This can be used if you wish to set up your own css style sheet to format the each walk. This is the your class name for the date/group <div>, normally set to "walk". Note that the walk status is concatenated on the end of the class name. This allows you to highlight changed or cancelled walks.
