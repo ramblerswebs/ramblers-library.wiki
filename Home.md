@@ -21,6 +21,6 @@ Using these methods has a number of advantages such as
 
 **[[Users: How to display walks on your web site]]**
 
-[[Web site: Installing the Ramblers Library software]]
+**[[Web site: Installing the Ramblers Library software]]**
 
-[[Developers: How to add your own display formats]]
+**[[Developers: How to add your own display formats]]**
