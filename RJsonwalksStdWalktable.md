@@ -3,7 +3,7 @@ The display lists your walks as a table with the following headings
 
 Note that the Meet column is missed out if none of your walks contains a meeting place
 Example code to add to your article or module
-'''
+```
 <?php
 //error_reporting(E_ALL);
 //ini_set('display_errors', 1);
@@ -14,7 +14,7 @@ $display->setTableClass("pantone7474white"); // optional statement to set table 
 $display->addGroupName=true; // optiona' statement to add Group name
 $feed->Display($display);  // display walks information
 ?>
-'''
+```
 The following option statements can be added in a similar way to the above
 $display->setTableClass("pantone7474white");
 $display->addGroupName=true;  (or false)
