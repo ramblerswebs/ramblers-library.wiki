@@ -10,11 +10,13 @@ To process such a walks feed requires some custom PHP code. This could be implem
 DirectPHP allows PHP code to be included within an Article or a Custom HTML module and hence its output be displayed as part of the article or module. This means we don't have to worry about how to write Joomla extensions. Also additional information can be included in the articles of Custom Html Module. You are also able to customise the code to your requirements.
 
 ## Features
+
 Using these methods has a number of advantages such as
 * The latest information is displayed from Walks Finder, so when a walks editor changes a walk you don't have to change your web site
 * Cancelled walks are flagged and can be listed
 * Changed walks are flagged and can be listed
 * Walks associated with a particlur strand can be displayed
+
 ## Further information
 
 [[Users: How to display walks on your web site]]
