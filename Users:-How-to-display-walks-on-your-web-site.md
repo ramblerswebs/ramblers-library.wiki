@@ -15,10 +15,10 @@ All you need do is include PHP code, based on the following, in some position wi
 //ini_set('display_errors', 1);
 $rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
-$display= new RJsonwalksStdSimplelist(); // code to display the walks in a particular format
-$feed->Display($display);  // display walks information
+$display= new RJsonwalksStdFulldetails(); // code to display the walks in a particular format
+$feed->Display($display);  // display walks information 
 
-$display=new RJsonwalksStdWalkscount();
+$display=new RJsonwalksStdWalkscount(); // additiona displays can be be used
 $feed->Display($display);  // display walks information a second time
 
 $display= new RJsonwalksStdListleaders();
@@ -34,14 +34,14 @@ $feed->Display($display);  // display walks information a third time
 
 Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can then select one or more display formats. Here we have used three different ways of displaying the walks information.
 
-1 `RjsonwalksStdSimplelist `- to list the walks
+1 `RJsonwalksStdFulldetails `- to list the walks with full details in an accordian display
 
 2 `RjsonwalksStdWalkscount `- to list the number of walks
 
 3 `RjsonwalksStdListleaders `- to list the leaders
 
 * $rafeedurl - set the url of the JSON walks feed that you wish to display
-* RJsonwalksStdSimplelist(); is one of a set of standard codes to display your walks in a specific format. 
+* RJsonwalksStdFulldetails(); is one of a set of standard codes to display your walks in a specific format. 
 * $feed->Display($display); - this statement actions the displays the walks in your defined format
 * another two display formats are then used to display the walks information a second and third time.
 
@@ -52,7 +52,7 @@ If you get errors then use these statements to get error reporting while you are
 error_reporting(E_ALL);  // comment out once your script is working
 ini_set('display_errors', 1);  // comment out once your script is working
 ```
-[[List of all the display formats that are available]]
+**[[List of all the display formats that are available]]**
 
 ### Notes 
 
@@ -63,6 +63,8 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 *    $feed->filterDayofweek($days) - removes any walks held on days not in the list
 *    $feed->noWalks($no) - remove any walks above this number, the oldest walks are removed
 *    $feed->filterStrands("strand"); - remove any walks that are not in this strand
+
+**Examples**
 
 ```
    $feed=new RJsonwalksFeed($rafeedurl);
