@@ -16,5 +16,9 @@ $feed->Display($display);  // display walks information
 ?>
 ```
 The following option statements can be added in a similar way to the above
-$display->setTableClass("pantone7474white");
+
+$display->setTableClass("display class"); display class to set the table format/header. It can be of the format
+pantonexxxx or pantonexxxxwhite where xxxx is a Ramblers pantone number e.g. 7474
+The first fotm displays black text and the second display white text in the table header
+
 $display->addGroupName=true;  (or false)
