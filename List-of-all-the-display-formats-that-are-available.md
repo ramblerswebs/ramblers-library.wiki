@@ -4,4 +4,4 @@ We will describe only the standard display formats and any group formats that ha
 
 [[Standard Display Formats]]
 
-[[DE02]] Derby and South Derbshire formats
+[[DE02]] Derby and South Derbyshire formats
