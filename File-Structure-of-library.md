@@ -18,6 +18,8 @@ For instance RJsonwalksWalks must have the R, J and the W in uppercase , with th
 
 The name RJsonwalksWalks defines the folder the class is stored in ramblers/jsonwalks/walks.php
 
+The uppercase implies a new directory level.
+
 R is converted to Ramblers
 
 Jsonwalks is jsonwalks because of the uppercase J
