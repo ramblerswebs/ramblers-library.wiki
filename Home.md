@@ -11,10 +11,11 @@ DirectPHP allows PHP code to be included within an Article or a Custom HTML modu
 
 ## Features
 Using these methods has a number of advantages such as
-* The latest information is displayed from Walks Finder
+* The latest information is displayed from Walks Finder, so when a walks editor changes a walk you don't have to change your web site
 * Cancelled walks are flagged and can be listed
 * Changed walks are flagged and can be listed
 * Walks associated with a particlur strand can be displayed
+## Further information
 
 [[Users: How to display walks on your web site]]
 
