@@ -5,13 +5,13 @@ Number of walks: nnn
 ```
 ### Public properties
 
-$display= new RJsonwalksStdWalkscount(); 
+`$display= new RJsonwalksStdWalkscount();`  // define the display method
 
-$display->tag="h2"; // change the html tag
+`$display->tag="h2";` // change the html tag to a header tag
 
-$display->startText="We have "; 
+`$display->startText="We have ";` // set the text before the number
 
-$display->endText=" more walks";
+`$display->endText=" more walks";`  // set the text after the number
 
 
 The above options would output
