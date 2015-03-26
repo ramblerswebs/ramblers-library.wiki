@@ -24,3 +24,7 @@ Using these methods has a number of advantages such as
 **[[Web site: Installing the Ramblers Library software]]**
 
 **[[Developers: How to add your own display formats]]**
+
+**Other options **
+
+**[[Users: How to add a list of files to an article/module]]**
