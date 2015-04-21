@@ -31,6 +31,9 @@ The Html `<a>` target for the above url
 
 `$display->localGradeTarget = "_parent";` 
 
+Specify if the Groups name should be highlighted for each walk
+
+`$display->displayGroup=true;` the default is false
 
 The following two options are useful if you want to use a CSS file to alter the presentation of the walks.
 
