@@ -18,4 +18,4 @@ The following standard formats are available
 
 **Map option**
 
-[[RJsonwalksLeafletMap]] - displays the walks on a map (using Leaflet mapping) , you can click on a walk to see basic details and then click on a link to see walks finder page
+[[RJsonwalksLeafletMapmarker]] - displays the walks on a map (using Leaflet mapping) , you can click on a walk to see basic details and then click on a link to see walks finder page
