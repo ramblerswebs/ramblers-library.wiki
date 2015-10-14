@@ -40,7 +40,7 @@ Note the code uses a class called  RjsonwalksFeed to read the json walks feed an
 
 3 `RjsonwalksStdListleaders `- to list the leaders
 
-* $rafeedurl - set the url of the JSON walks feed that you wish to display
+* $rafeedurl - set the url of the JSON walks feed that you wish to display, for details of the options on the feed url see [[Ramblers: Group walks and events manager]]
 * RJsonwalksStdFulldetails(); is one of a set of standard codes to display your walks in a specific format. 
 * $feed->Display($display); - this statement actions the displays the walks in your defined format
 * another two display formats are then used to display the walks information a second and third time.
