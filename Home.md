@@ -25,6 +25,8 @@ Using these methods has a number of advantages such as
 
 **[[Developers: How to add your own display formats]]**
 
+**[[ramblers: Group walks and events manager]]**
+
 **Other options **
 
 **[[Users: How to add a list of files to an article/module]]**
