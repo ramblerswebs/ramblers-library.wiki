@@ -12,17 +12,18 @@ The Group Walks finder also has a feed that provides information in XML/JSON for
 Feed URL and Syntax
 (DE02 used in the examples below being the code for the Derby & S Derbyshire Ramblers)
 
-* Basic syntax – http://www.ramblers.org.uk/api/lbs/walks?groups=DE02 (for a list of all walks by this group)
+* **Basic syntax** – http://www.ramblers.org.uk/api/lbs/walks?groups=DE02 (for a list of all walks by this group)
 
-* Full syntax – http://www.ramblers.org.uk/api/lbs/walks?groups=DE02,DE01&days=Saturday,Sunday&distance=4-10&limit=5&dow=1
+* **Full syntax** – http://www.ramblers.org.uk/api/lbs/walks?groups=DE02,DE01&days=Saturday,Sunday&distance=4-10&limit=5&dow=1
 
 **Parameters**
 
 Specify any or none of the following each separated by "&":
-*  Groups=DE02,DE01 - where DE01,DE02 is a list of one or more comma separated group codes.
-*  Days=Saturday,Sunday – is a list of one or more days of the week that restrict which walks are listed (the default is all days)
-*  Distance=4-10 – is a range of distances that restrict which walks are listed (the default is all distances)
-*  Limit=5 – is the maximum number of walks to display (the default if not provided is 20)
-* Group walks and events manager: Editors’ manual
-*  Dow=0 OR dow=1 – is to specify whether the day of the week should be displayed in the walks title (the default is 1 to display the day of the week)
+* **Groups**=DE02,DE01 - where DE01,DE02 is a list of one or more comma separated group codes.
+* **Days**=Saturday,Sunday – is a list of one or more days of the week that restrict which walks are listed (the default is all days)
+* **Distance**=4-10 – is a range of distances that restrict which walks are listed (the default is all distances)
+* **Limit**=5 – is the maximum number of walks to display (the default if not provided is 20)
+* **Dow**=0 OR dow=1 – is to specify whether the day of the week should be displayed in the walks title (the default is 1 to display the day of the week)
+
+
 Cancelled walks, together with the reason, are included so you are able to flag this information via your web site.
