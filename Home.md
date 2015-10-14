@@ -25,7 +25,7 @@ Using these methods has a number of advantages such as
 
 **[[Developers: How to add your own display formats]]**
 
-**[[ramblers: Group walks and events manager]]**
+**[[Ramblers: Group walks and events manager]]**
 
 **Other options **
 
