@@ -29,4 +29,8 @@ Using these methods has a number of advantages such as
 
 **Other options **
 
+##Walks and events
+
+**[[Users: Displaying an events calendar]]**
+
 **[[Users: How to add a list of files to an article/module]]**
