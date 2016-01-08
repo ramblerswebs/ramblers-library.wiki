@@ -4,7 +4,7 @@ It is useful to include this output in a home page article so that members can s
 
 Typical display
 
-
+![cancelled walk](http://79.170.44.77/ramblers-webs.org.uk/wiki01/cancelledwalk.jpg)
 
 **Example**
 ```
