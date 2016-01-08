@@ -21,8 +21,11 @@ $display->Display($events);  // display walks information
 ## Syntax
 
 Define the size of the calendar display (in pixels)
-' $display= new REventCalendar(250); a value of 250 or 400 may be supplied, an other value results in a size of 250px
- 
+` $display= new REventCalendar(250); // create a calendar of width 250px
+` $display= new REventCalendar(400); // create a calendar of width 400px
+
+Any other value for the width will result in a width of 250px
+
 The following options are useful if you want to use a CSS file to alter the presentation of the walks.
 
 Set the `<div>` class for any walks displayed
