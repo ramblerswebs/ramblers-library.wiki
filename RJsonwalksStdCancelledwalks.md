@@ -3,6 +3,7 @@ Only walks that have been cancelled on the Led Walks database are listed. If the
 It is useful to include this output in a home page article so that members can see if a walk has been cancelled.
 
 Typical display
+
 ![Canelled walk](http://79.170.44.77/ramblers-webs.org.uk/wiki01/cancelledwalk.jpg)
 
 **Example**
