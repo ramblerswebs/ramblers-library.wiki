@@ -15,7 +15,7 @@ Using these methods has a number of advantages such as
 * The latest information is displayed from Walks Finder, so when a walks editor changes a walk you don't have to change your web site
 * Cancelled walks are flagged and can be listed
 * Changed walks are flagged and can be listed
-* Walks associated with a particlur strand can be displayed
+* Walks associated with a particular strand can be displayed
 
 ## Further information
 
@@ -27,10 +27,12 @@ Using these methods has a number of advantages such as
 
 **[[Ramblers: Group walks and events manager]]**
 
-**Other options **
+
 
 ##Walks and events
 
 **[[Users: Displaying an events calendar]]**
+
+### **Other options **
 
 **[[Users: How to add a list of files to an article/module]]**
