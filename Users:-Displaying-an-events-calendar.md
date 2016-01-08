@@ -4,6 +4,8 @@ At the moment it is only possible to get a feed containing walks. There is no fe
 
 Below we describe how to display an Events Calendar, at the moment only walks can be added to the calendar but hopefully an events feed will allow us to add events.
 
+![Calendar](http://79.170.44.77/ramblers-webs.org.uk/wiki01/calendar.jpg)
+
 **Example**
 ```
 <?php
