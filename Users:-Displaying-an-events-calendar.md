@@ -14,8 +14,8 @@ Months are displayed for the current date up to the last date with an event, to 
 **Example**
 ```
 <?php
-error_reporting(E_ALL);
-ini_set('display_errors', 1);
+//error_reporting(E_ALL); // remove // comments to see error messages
+//ini_set('display_errors', 1);
 $rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de01,de02,de03,de04";
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
 $events=new REventGroup(); // create a group of events
