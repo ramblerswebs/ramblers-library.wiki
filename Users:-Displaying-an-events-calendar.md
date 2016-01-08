@@ -8,7 +8,7 @@ Below we describe how to display an Events Calendar, at the moment only walks ca
 
 Dates with an event are shown in **Bold**. If the user hovers over a bold date they will see a list of events. Each item is a link to the main Ramblers web site for that event (or walk)
 
-The user can use the **Next **and **Prev **buttons to change the month.
+The user can use the **Next** and **Prev** buttons to change the month.
 Months are displayed for the current date up to the last date with an event, to a maximum of 12 months.
 
 **Example**
