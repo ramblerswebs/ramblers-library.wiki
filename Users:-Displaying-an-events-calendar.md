@@ -37,7 +37,7 @@ Any other value for the width will result in a width of 250px
 
 **Display All Months**
 
-`display->displayAll();`  // place between the new statement and the `$display->Display($events);` statement
+`display->displayAll();`  // place after the new REventCalendar statement and before the display
 
 The following options are useful if you want to use a CSS file to alter the presentation of the walks.
 
