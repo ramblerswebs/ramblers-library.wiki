@@ -1,9 +1,9 @@
 You can add any of our display formats into articles or modules
 
-It is normal to use the RJsonwalksStdNextwalks in a module to give a similar dispaly as the old RSS feed.
+It is normal to use the RJsonwalksStdNextwalks in a module to give a similar display as the old RSS feed.
 
 Other display methods are more suitable for use in an article.
-You can display your walks in a various ways, tables, lists, accordian, and maps.
+You can display your walks in a various ways, tables, lists, accordion, and maps.
 
 ## How to invoke a feed and display your walks in an article
 
@@ -18,7 +18,7 @@ $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and
 $display= new RJsonwalksStdFulldetails(); // code to display the walks in a particular format
 $feed->Display($display);  // display walks information 
 
-$display=new RJsonwalksStdWalkscount(); // additiona displays can be be used
+$display=new RJsonwalksStdWalkscount(); // additional displays can be be used
 $feed->Display($display);  // display walks information a second time
 
 $display= new RJsonwalksStdListleaders();
@@ -34,7 +34,7 @@ $feed->Display($display);  // display walks information a third time
 
 Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can then select one or more display formats. Here we have used three different ways of displaying the walks information.
 
-1 `RJsonwalksStdFulldetails `- to list the walks with full details in an accordian display
+1 `RJsonwalksStdFulldetails `- to list the walks with full details in an accordion display
 
 2 `RjsonwalksStdWalkscount `- to list the number of walks
 
@@ -82,7 +82,7 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 
 ## Include the output of a feed in a custom html module
 
-To list walks in a Custom HTML module you include code simialar to the above within the module.
+To list walks in a Custom HTML module you include code similar to the above within the module.
 
 The most suitable display class is RJsonwalksStdNextwalks, including code based on that below will list brief details of each walk.
 
