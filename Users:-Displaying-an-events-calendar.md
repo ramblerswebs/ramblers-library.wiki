@@ -31,6 +31,8 @@ $display->Display($events);  // display walks information
 
 `$display= new REventCalendar(0);` // create a calendar of variable width suitable for displaying in a Gantry sidebar which uses 25% of the width
 
+Note: The above option may result in the calendar being larger, or smaller, than the sidebar area. It is not possible to know the sidebar size, only the full window size. The implementation therefore has to assume the size of the sidebar relative to the window.
+
 `$display= new REventCalendar(200);` // create a calendar of width 200px
 
 `$display= new REventCalendar(250);` // create a calendar of width 250px
