@@ -2,9 +2,9 @@ You can add any of our display formats into articles or modules
 
 You can display your walks in a various ways, tables, lists, accordion, and maps. Either within an article or a module.
 
-## How to invoke a feed and display your walks in an article
+## How to invoke a feed and display your walks in an article or Custom html module
 
-All you need do is include PHP code, similar to the following, in some position within your article.
+All you need do is include PHP code, similar to the following, in some position within your article or module.
 
 ```
 Some text in the article.
@@ -21,26 +21,42 @@ $feed->Display($display);  // display walks information a second time
 ?>
 Some further text in the article 
 ```
+
+### Copying code to your article or modules
+
 **Please note** that if you copy any example code from this wiki to an article or module then you MUST paste it in as plain text. Otherwise you will copy in some formatting tags which will mean your walks are not displayed correctly. There are some ways of doing this
 * paste the text into Notepad or equivalent, and then copy and paste it from there
 * paste the text in using the Joomla/JCE Paste as text option
 * alternatively retype the statements.
 * If you have already copied the text across then you can also highlight the text and use the JCE Clear Formatting option.
 
-### Notes on above code
+## Including the output of a feed in a Custom html module
 
-Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can then select one or more display formats. Here we have used three different ways of displaying the walks information.
+To list walks in a Custom HTML module you include code similar to the above within the module.
+
+The most suitable display class is RJsonwalksStdNextwalks, 
+
+```
+$display= new RJsonwalksStdNextwalks(); // display walks in a Next Walks format
+
+```
+
+**Note:** You MUST also set the module option **Prepare Content**, this option is under the Options tag (J3) and it should be set to **YES**.
+
+If this option is not set the code is displayed and not processed.
+
+## Notes on above code
+
+Note the code uses a class called  RjsonwalksFeed to read the json walks feed and process the data. The user can then select one or more display formats. Here we have used two different ways of displaying the walks information.
 
 1 `RJsonwalksStdFulldetails `- to list the walks with full details in an accordion display
 
 2 `RjsonwalksStdWalkscount `- to list the number of walks
 
-3 `RjsonwalksStdListleaders `- to list the leaders
-
 * $rafeedurl - set the url of the JSON walks feed that you wish to display, for details of the options on the feed url see [[Ramblers: Group walks and events manager]]
 * RJsonwalksStdFulldetails(); is one of a set of standard codes to display your walks in a specific format. 
 * $feed->Display($display); - this statement actions the displays the walks in your defined format
-* another two display formats are then used to display the walks information a second and third time.
+* another display format are then used to display the walks information a second time.
 
 
 If you get errors then use these statements to get error reporting while you are testing your code.
@@ -77,25 +93,3 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 
 **[[Ensuring the most up to date information is being displayed]]**
 
-## Include the output of a feed in a custom html module
-
-To list walks in a Custom HTML module you include code similar to the above within the module.
-
-The most suitable display class is RJsonwalksStdNextwalks, including code based on that below will list brief details of each walk.
-
-```
-<?php
-//error_reporting(E_ALL);
-//ini_set('display_errors', 1);
-$rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";
-$feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
-$feed->setNewWalks(10); // new is up to 10 days
-$feed->noWalks(5); // set number of walks
-$display= new RJsonwalksStdNextwalks(); // code to display the walks in a particular format
-$feed->Display($display);  // display walks information
-?>
-```
-
-**Note:** You must also set the module option **Prepare Content**, this option is under the Options tag (J3) and it should be set to **YES**.
-
-If this option is not set the code is displayed and not processed.
