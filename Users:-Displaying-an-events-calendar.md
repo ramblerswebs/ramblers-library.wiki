@@ -44,6 +44,8 @@ Any other value for the width will result in a width of 250px
 
 **Display All Months**
 
+Display all the months (up to 12) that have walks. This in place of a single month with Next and Prev options.
+
 `display->displayAll();`  // place after the new REventCalendar statement and before the display
 
 The following options are useful if you want to use a CSS file to alter the presentation of the walks.
