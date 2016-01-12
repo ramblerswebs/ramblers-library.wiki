@@ -8,7 +8,7 @@ The following standard formats are available
 
 [[RJsonwalksStdListleaders]] - displays the walks leaders/contacts in a list
 
-[[RJsonwalksStdNextwalks]] - displays short list of walks with a short description with links to Rambler.org.uk walks pages, suitable for display in a module
+[[RJsonwalksStdNextwalks]] - displays short list of walks with a short description with links to Rambler.org.uk walks pages, suitable for display in a module. It is normal to use the RJsonwalksStdNextwalks in a module to give a similar display as the old RSS feed.
 
 [[RJsonwalksStdSimplelist]] - displays the walks as a simple list
 
