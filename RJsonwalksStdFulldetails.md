@@ -15,6 +15,9 @@ $feed->Display($display);  // display walks information
 ```
 
 ## Syntax
+
+**The following are optional and can be omitted**
+
 Specify a url that describes the National Grading structure
 
 `$display->nationalGradeHelp = "http://somewhere.com/grades.html";` 
