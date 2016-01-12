@@ -1,34 +1,31 @@
 You can add any of our display formats into articles or modules
 
-It is normal to use the RJsonwalksStdNextwalks in a module to give a similar display as the old RSS feed.
-
-Other display methods are more suitable for use in an article.
-You can display your walks in a various ways, tables, lists, accordion, and maps.
+You can display your walks in a various ways, tables, lists, accordion, and maps. Either within an article or a module.
 
 ## How to invoke a feed and display your walks in an article
 
-All you need do is include PHP code, based on the following, in some position within your article.
+All you need do is include PHP code, similar to the following, in some position within your article.
 
 ```
+Some text in the article.
 <?php
-//error_reporting(E_ALL);
+//error_reporting(E_ALL); // Uncomment these two lines to get errors displayed
 //ini_set('display_errors', 1);
-$rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02";
+$rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02"; // replace de02 with your group's code
 $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
 $display= new RJsonwalksStdFulldetails(); // code to display the walks in a particular format
 $feed->Display($display);  // display walks information 
 
 $display=new RJsonwalksStdWalkscount(); // additional displays can be be used
 $feed->Display($display);  // display walks information a second time
-
-$display= new RJsonwalksStdListleaders();
-$feed->Display($display);  // display walks information a third time
 ?>
+Some further text in the article 
 ```
 **Please note** that if you copy any example code from this wiki to an article or module then you MUST paste it in as plain text. Otherwise you will copy in some formatting tags which will mean your walks are not displayed correctly. There are some ways of doing this
 * paste the text into Notepad or equivalent, and then copy and paste it from there
 * paste the text in using the Joomla/JCE Paste as text option
 * alternatively retype the statements.
+* If you have already copied the text across then you can also highlight the text and use the JCE Clear Formatting option.
 
 ### Notes on above code
 
