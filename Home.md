@@ -26,13 +26,3 @@ Using these methods has a number of advantages such as
 **[[Developers: How to add your own display formats]]**
 
 **[[Ramblers: Group walks and events manager]]**
-
-
-
-##Walks and events
-
-**[[Users: Displaying an events calendar]]**
-
-### **Other options **
-
-**[[Users: How to add a list of files to an article/module]]**
