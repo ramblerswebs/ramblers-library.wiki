@@ -2,7 +2,8 @@ The display lists your walks as a table with the following headings
 "Date", "Meet", "Start", "Title", "Distance", "Grade", "Contact"
 
 Note that the Meet column is missed out if none of your walks contains a meeting place
-Example code to add to your article or module
+
+## Example code to add to your article or module
 ```
 <?php
 //error_reporting(E_ALL);
@@ -17,13 +18,13 @@ $feed->Display($display);  // display walks information
 ```
 The following optional statements can be added in a similar way to the above
 
-`$display->setTableClass("display class");` display class to set the table format/header. It can be of the format
+`$display->setTableClass("class");` display class to set the table format/header. It can be of the format
 pantonexxxx or pantonexxxxwhite where xxxx is a Ramblers pantone number e.g. 7474
 The first form displays black text and the second displays white text in the table header
 
 `$display->addGroupName=true;`  (or false) If true this statement causes the Group Name to be added to the table contents.
 
-`$display->link=true;` (or false) If true a link from the walk's title is set up to go to the appropriate Walks Finder dislpay of the walk.
+`$display->link=true;` (or false) If true a link from the walk's title is set up to go to the appropriate Walks Finder display of the walk.
 
 `$display->addDescription = true;` (or false) If true (the default) then the walks Description field is displayed under the Title.
 
