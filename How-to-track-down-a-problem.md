@@ -25,11 +25,17 @@ First thing to do is to carefully check your code
 * Do lines have correct semicolons (;) ?
 
 If that does not help then try changing the following lines
+
 change the lines
+
 `//error_reporting(E_ALL); `
+
 `//ini_set('display_errors', 1);`
+
 to 
+
 `error_reporting(E_ALL); `
+
 `ini_set('display_errors', 1);`
 
 This turns on some error reporting.
@@ -47,19 +53,31 @@ You can check if your walks feed url is correct and what walks are being retriev
 You should see a display of your walks in an XML format.
 Below is a snippet of a typical display.
 If you get this sort of display then your walks feed url is probably correct. You can inspect it to see if all the walks your expected are present in the file. Contact London if you think you are not retrieving the correct walks.
+
 If you get an error message instead of an XML output then look at the syntax of the feed url.
 
 **Typical XML display**
 `<ArrayOfWalk xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/Unified.ram.Common.classes.lbs">`
+
   `<Walk>`
+
     `<AdditionalNotes></AdditionalNotes>`
+
     `<AscentFeet i:nil="true" />`
+
     `<AscentMetres i:nil="true" />`
+
     `<AttendanceChildren i:nil="true" />`
+
     `<AttendanceMembers i:nil="true" />`
+
     `<AttendanceNonMembers i:nil="true" />`
+
     `<CancellationReason></CancellationReason>`
+
     `<Date>2016-01-13T00:00:00</Date>`
+
     `<DateCreated>2015-11-18T15:42:07+00:00</DateCreated>`
+
     `<DateUpdated>2015-11-18T15:42:27+00:00</DateUpdated>`
     
