@@ -28,9 +28,8 @@ If that does not help then try changing the following lines
 
 change the lines
 
-`//error_reporting(E_ALL); `
-
-`//ini_set('display_errors', 1);`
+> //error_reporting(E_ALL);
+> //ini_set('display_errors', 1);
 
 to 
 
