@@ -35,9 +35,10 @@ change the lines
 
 to 
 
-`error_reporting(E_ALL); `
-
-`ini_set('display_errors', 1);`
+```
+error_reporting(E_ALL); 
+ini_set('display_errors', 1);
+```
 
 This turns on some error reporting.
 Clear the Joomla cache and refresh the screen
@@ -58,27 +59,17 @@ If you get this sort of display then your walks feed url is probably correct. Yo
 If you get an error message instead of an XML output then look at the syntax of the feed url.
 
 **Typical XML display**
-`<ArrayOfWalk xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/Unified.ram.Common.classes.lbs">`
-
-  `<Walk>`
-
-    `<AdditionalNotes></AdditionalNotes>`
-
-    `<AscentFeet i:nil="true" />`
-
-    `<AscentMetres i:nil="true" />`
-
-    `<AttendanceChildren i:nil="true" />`
-
-    `<AttendanceMembers i:nil="true" />`
-
-    `<AttendanceNonMembers i:nil="true" />`
-
-    `<CancellationReason></CancellationReason>`
-
-    `<Date>2016-01-13T00:00:00</Date>`
-
-    `<DateCreated>2015-11-18T15:42:07+00:00</DateCreated>`
-
-    `<DateUpdated>2015-11-18T15:42:27+00:00</DateUpdated>`
+```
+<ArrayOfWalk xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/Unified.ram.Common.classes.lbs">
+  <Walk>
+    <AdditionalNotes></AdditionalNotes>
+    <AscentFeet i:nil="true" />
+    <AscentMetres i:nil="true" />
+    <AttendanceChildren i:nil="true" />
+    <AttendanceMembers i:nil="true" />
+    <AttendanceNonMembers i:nil="true" />
+    <CancellationReason></CancellationReason>
+    <Date>2016-01-13T00:00:00</Date>
+    <DateCreated>2015-11-18T15:42:07+00:00</DateCreated>
+    <DateUpdated>2015-11-18T15:42:27+00:00</DateUpdated>
     
