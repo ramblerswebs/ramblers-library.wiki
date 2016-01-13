@@ -10,7 +10,7 @@ If the web site just displays a blank page then something fundamental has happen
 * Clear the Joomla cache and refresh the screen
 This should result in the site displaying an error message. Try and correct the error, also see other advice below.
 
-Set **Global Configuration** options back to **Debug **No and **Error Reporting** Default
+Set **Global Configuration** options back to **Debug** No and **Error Reporting** to Default
 
 ## Web page displays just the PHP Code
 * Check the <?php and ?> around the code are coorect and start in column 1.
