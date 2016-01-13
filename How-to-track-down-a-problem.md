@@ -15,7 +15,7 @@ Set **Global Configuration** options back to **Debug** No and **Error Reporting*
 ## Web page displays just the PHP Code
 * Check the <?php and ?> around the code are correct and start in column 1.
 * If the code is in a Module did you set the **Prepare Content** option to yes
-* Clear Joomla the cache and refresh the screen
+* Clear the Joomla cache and refresh the screen
 
 ## Article/Module is blank where the PHP display should be
 
