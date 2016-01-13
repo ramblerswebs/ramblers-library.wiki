@@ -2,13 +2,13 @@
 
 ## Web site displays a blank page
 
-If the web site just displays a blank page then something fundamental has happened. Follow the steps below
+If the web site just displays a blank page then something fundamental has happened, an error in your code. Follow the steps below
 * Go into the **Global Configuration** and 
 * Enter the **System** tab and set **Debug** to Yes
 * Enter the Server tab and set **Error Reporting** to maximum
 * Save the **Global Configuration**
 * Clear the Joomla cache and refresh the screen
-This should result in the site displaying an error message. Try and correct the error.
+This should result in the site displaying an error message. Try and correct the error, also see other advice below.
 
 Set **Global Configuration** options back to **Debug **No and **Error Reporting** Default
 
