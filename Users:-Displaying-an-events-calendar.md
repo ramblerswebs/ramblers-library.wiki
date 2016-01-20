@@ -49,7 +49,7 @@ Display all the months (up to 12) that have walks. This in place of a single mon
 
 `display->displayAll();`  // place after the new REventCalendar statement and before the display
 
-** Format of Month/Year**
+**Format of Month/Year**
 
 `$display->setMonthFormat("Y M");` Option to change the format of the Month and Year displayed in the calendar
 
@@ -72,9 +72,15 @@ Y - A full numeric representation of a year, 4 digits, e.g. Examples: 1999 or 20
 y - A two digit representation of a year, e.g. Examples: 99 or 03
 
 Valid options would be:
-"Y M" to give 2016 Jan
-"F 'y" to give January '16
-"F Y" to give January 2016
+
+`"Y M"` to give `2016 Jan`
+
+`"F 'y"` to give `January '16`
+
+`"F Y"` to give `January 2016`
+
+
+**Setting you own CSS Styles**
 
 The following options are useful if you want to use a CSS file to alter the presentation of the walks.
 
