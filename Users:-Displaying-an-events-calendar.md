@@ -22,6 +22,7 @@ $feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and
 $events=new REventGroup(); // create a group of events
 $events->addWalks($feed);  // add walks to the group of events
 $display= new REventCalendar(250); // code to display the walks in a particular format, size: 250 or 400
+$display->setMonthFormat("Y M"); // optional format of Month/Year
 $display->Display($events);  // display walks information
 ?>
 ```
@@ -47,6 +48,33 @@ Any other value for the width will result in a width of 250px
 Display all the months (up to 12) that have walks. This in place of a single month with Next and Prev options.
 
 `display->displayAll();`  // place after the new REventCalendar statement and before the display
+
+** Format of Month/Year**
+
+`$display->setMonthFormat("Y M");` Option to change the format of the Month and Year displayed in the calendar
+
+This is a string with the following options
+
+**Month**
+
+F - A full textual representation of a month, such as January or March, e.g. January through December
+
+m - Numeric representation of a month, with leading zeros, e.g. 01 through 12
+
+M - A short textual representation of a month, three letters, e.g. Jan through Dec
+
+n - Numeric representation of a month, without leading zeros, e.g. 1 through 12
+
+**Year**
+
+Y - A full numeric representation of a year, 4 digits, e.g. Examples: 1999 or 2003
+
+y - A two digit representation of a year, e.g. Examples: 99 or 03
+
+Valid options would be:
+"Y M" to give 2016 Jan
+"F 'y" to give January '16
+"F Y" to give January 2016
 
 The following options are useful if you want to use a CSS file to alter the presentation of the walks.
 
