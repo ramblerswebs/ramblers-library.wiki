@@ -76,6 +76,7 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
 *    `$feed->filterDayofweek($days);` - removes any walks held on days not in the list
 *    `$feed->noWalks($no);` - remove any walks above this number, the oldest walks are removed
 *    `$feed->filterStrands("strand");` - remove any walks that are not in this strand
+*    `$feed->setDisplayLimit($no);` - this limits the number of walks that are initially displayed. If there are more walks then a button appears at the end of the list so that the user can display the next group of walks
 
 **Examples**
 
@@ -86,6 +87,7 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
    $feed->filterDayofweek(array("Saturday","Sunday")); 
    $feed->noWalks(5);
    $feed->filterStrands("changed since first published"); 
+   $feed->setDisplayLimit(50);
 
 ```
 
