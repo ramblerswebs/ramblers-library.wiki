@@ -55,3 +55,23 @@ The resultant display will look something like this
 
 
 TEST FEATURE try adding our walks into your Calendar software [Download Calendar](https://en.wikipedia.org/wiki/ICalendar) any text after the link
+
+##Second example - Displaying walk details and then a download link
+
+In the code example below the Wednesday walks for DE02 are displayed us in the RJsonwalksStdFulldetails format and then a download link is displayed.
+
+```
+<?php
+//error_reporting(E_ALL);
+//ini_set('display_errors', 1);
+$rafeedurl ="http://www.ramblers.org.uk/api/lbs/walks?groups=de02&days=Wednesday";
+$feed=new RJsonwalksFeed($rafeedurl); // standard software to read json feed and decode file
+$display= new RJsonwalksStdFulldetails(); // code to display the walks in a particular format
+$feed->Display($display);  // display walks information
+$events=new REventGroup(); // create a group of events
+$events->addWalks($feed); // add walks to the group of events
+$display= new REventDownload();
+$display->setPreText("TEST FEATURE try adding our Wednesday walks into your Calendar software ");
+$display->Display("de02walkswed",$events); // display walks information
+?>
+```
