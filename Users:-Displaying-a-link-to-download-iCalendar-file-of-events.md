@@ -3,13 +3,21 @@ Rather than printing walk details it can be useful to download walks (and hopefu
 This option allows you to add a link in an article or module that enables the user to download the walks you have defined onto their device.
 
 This involves the following steps
+
 1. Defining a walks feed
+
 2. Setting up a Group of Events
+
 3. Adding the walks to this group
+
 4. Create a new Event Download link
+
 5. Set up any text you want to display before or after the link
+
 6. Set up the text to display as the link
+
 7. Display the link
+
 
 The example below shows the code to do this with an addition two lines to display the walks as a calendar
 
