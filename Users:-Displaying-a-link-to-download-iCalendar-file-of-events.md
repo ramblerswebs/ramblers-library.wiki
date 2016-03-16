@@ -30,3 +30,18 @@ $display->setLinkText("Download Calendar");
 $display->Display("unique name",$events); // display walks information
 ?>
 ```
+
+## Syntax
+
+`$display->setPreText("TEST FEATURE try adding our walks into your Calendar software ");` This line is optional and sets any text you want displayed before the link. 
+
+`$display->setPostText("any text after the link");` Again this line is optional and sets any text you want displayed after the link.
+
+`$display->setLinkText("Download Calendar");` This is optional an it sets the text to be used as link, the default is "Download Calendar"
+
+`$display->Display("unique name",$events);` This displays the text as defined above and the link to download the [iCalendar](https://en.wikipedia.org/wiki/ICalendar) data.
+
+The resultant display will look something like this 
+
+
+TEST FEATURE try adding our walks into your Calendar software [Download Calendar](https://en.wikipedia.org/wiki/ICalendar) any text after the link
