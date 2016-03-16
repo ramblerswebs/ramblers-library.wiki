@@ -12,6 +12,8 @@ We will describe only the standard display formats and any group formats that ha
 
 **[[Users: Displaying an events calendar]]**
 
+**[[Users: Displaying a link to download iCalendar file of events]]** This allows uses to add events into their calendar software on their PC, tablet or mobile.
+
 ### **Other options **
 
 **[[Users: How to add a list of files to an article/module]]**
