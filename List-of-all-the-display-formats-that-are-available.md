@@ -12,7 +12,7 @@ We will describe only the standard display formats and any group formats that ha
 
 **[[Users: Displaying an events calendar]]**
 
-**[[Users: Displaying a link to download iCalendar file of events]]** This allows uses to add events into their calendar software on their PC, tablet or mobile.
+**[[Users: Displaying a link to download iCalendar file of events]]** This allows uses to add events into their calendar software on their PC, tablet or mobile. [iCalendar](https://en.wikipedia.org/wiki/ICalendar)
 
 ### **Other options **
 
