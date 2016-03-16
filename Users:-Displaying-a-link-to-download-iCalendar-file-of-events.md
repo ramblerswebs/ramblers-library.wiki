@@ -49,6 +49,8 @@ $display->Display("unique name",$events); // display walks information
 
 `$display->Display("unique name",$events);` This displays the text as defined above and the link to download the [iCalendar](https://en.wikipedia.org/wiki/ICalendar) data.
 
+`unique name` - this field must be a unique (to your your web site) name for this particular download link. It is used as a name to cache the download file and hence MUST only contain alpha numeric characters. If you have download code for different groups of walks then make sure the unique name is different in each case.
+
 The resultant display will look something like this 
 
 
