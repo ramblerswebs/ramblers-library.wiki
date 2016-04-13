@@ -40,7 +40,7 @@ Specify if the Groups name should be highlighted for each walk
 
 Specify if the contact name and telephone should be added to summary line
 
-`$display->addContacttoHeader=true;
+`$display->addContacttoHeader=true;`
 
 The following two options are useful if you want to use a CSS file to alter the presentation of the walks.
 
