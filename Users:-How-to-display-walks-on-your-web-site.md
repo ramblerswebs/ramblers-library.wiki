@@ -90,11 +90,11 @@ Once the new RJsonwalksFeed class object has been created there are a number of 
    $feed->noWalks(5);
    $feed->filterStrands("changed since first published"); 
    $feed->setDisplayLimit(50);
-   // filter feed by date
+   // filter feed by dates
    $datefrom=new DateTime('2016-05-01'); // set start date
    $dateto=new DateTime('2016-06-11');  // set end date
    $feed->filterDateRange($datefrom, $dateto);  // remove walks outside date range
-   // or
+   // or filter feed from date and date interval
    $datefrom=new DateTime(); // set date to today
    $dateto=new DateTime(); // set date to today
    $dateto->add(new DateInterval('P1M')); // add one month, 'P3M' is 3 months, 'P30D' is 30 days
