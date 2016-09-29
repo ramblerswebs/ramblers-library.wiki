@@ -16,4 +16,9 @@ $feed->Display($display);
 
 ## Syntax
 
-There are no additional options
+`$display->setLegend("option"); `- by default a legend is displayed at the top/above the map.
+Possible values of "options":-
+* "top" - display legend above map
+* "bottom" - display legend below map
+* "none" - no not display a legend
+* "top bottom" - display legend above and below map
