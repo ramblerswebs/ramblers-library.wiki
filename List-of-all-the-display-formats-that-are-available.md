@@ -1,4 +1,4 @@
-##Walks
+## Walks
 
 There are a number of standard display formats defined, in addition groups can define there own formats. 
 
@@ -8,7 +8,7 @@ We will describe only the standard display formats and any group formats that ha
 
 [[DE02]] Derby and South Derbyshire formats
 
-##Walks and events
+## Walks and events
 
 **[[Users: Displaying an events calendar]]**
 
