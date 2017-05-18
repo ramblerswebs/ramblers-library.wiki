@@ -1,8 +1,8 @@
 The display lists your walks grouped by Month.
 Each walk is listed as 
-
+```
 Date, Meeting details, Start details, Title, [Description], Distance, Contact
-
+```
 where Description is optional, default is false
 
 ## Example code to add to your article or module
