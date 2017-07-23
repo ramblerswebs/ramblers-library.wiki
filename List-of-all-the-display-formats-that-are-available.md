@@ -6,6 +6,8 @@ We will describe only the standard display formats and any group formats that ha
 
 [[Standard Display Formats]]
 
+[[Display links about National Walks Grades]]
+
 [[DE02]] Derby and South Derbyshire formats
 
 ## Walks and events
