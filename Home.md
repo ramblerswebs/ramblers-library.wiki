@@ -4,6 +4,9 @@ This wiki describes the options that can be included in a Ramblers website when 
 The library's main focus is on displaying walks from the Group Walks and Events system.
 However there are other minor facilities, such as listing files, and it is hoped that we can also retrieve and display Events in the future. This will require an Events feed being available.
 
+## Ramblers Library Version
+This wiki relates to version 2.1.0 and above.
+
 # Ramblers json walks feed.
 
 ## Purpose
