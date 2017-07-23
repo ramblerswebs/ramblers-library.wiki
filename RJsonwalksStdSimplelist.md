@@ -21,6 +21,8 @@ The following optional statements can be added in a similar way to the above
 
 `$display->addDescription=true;` (or false) If true this statement causes the description to be displayed.
 
-`$display->addGridRef=true` (or false) If true then the Grid Reference is added to the Meeting and Starting details.
+`$display->addGridRef=true;` (or false) If true then the Grid Reference is added to the Meeting and Starting details.
+
+`$display->addStartGridRef= true;` or false; If true the Grid Reference is added to the Starting details, but not the meeting place.
 
 
