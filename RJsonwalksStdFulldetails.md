@@ -45,6 +45,9 @@ Specify if the contact name and telephone should be added to summary line
 Specify if national walk grade icons should be displayed, the default is true.
 `$display->displayGradesIcon=true;` or false.
 
+Specify if national walk grades help page sidebar should be displayed, the default is true.
+`$display->displayGradesSidebar=true;` or false.
+
 The following two options are useful if you want to use a CSS file to alter the presentation of the walks.
 
 Set the `<div>` class for the overall collection of walks
