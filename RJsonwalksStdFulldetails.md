@@ -41,6 +41,7 @@ Specify if the Groups name should be highlighted for each walk
 Specify if the contact name and telephone should be added to summary line
 
 `$display->addContacttoHeader=true;`
+
 Specify if national walk grade icons should be displayed, the default is true.
 `$display->displayGradesIcon=true;` or false.
 
