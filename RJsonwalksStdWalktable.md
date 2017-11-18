@@ -30,6 +30,8 @@ The first form displays black text and the second displays white text in the tab
 
 `$display->addLocation = false; If true (the default) then the gridref and postcode is added to the Meeting and Starting details.
 
+Specify if national walk grade icons should be displayed, the default is true.
+`$display->displayGradesIcon=true;` or false.
 
 **Advanced options**
 
