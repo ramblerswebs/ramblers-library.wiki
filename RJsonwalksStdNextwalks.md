@@ -22,3 +22,6 @@ Syntax
 `$display->feedClass = "walksfeed";`- change the `<ul>` class for all the walks
 
 `$display->noWalks(5);`- limit the number of walks displayed
+
+Specify if national walk grade icons should be displayed, the default is true.
+`$display->displayGradesIcon=true;` or false.
