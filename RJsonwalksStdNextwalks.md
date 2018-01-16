@@ -25,3 +25,6 @@ Syntax
 
 Specify if national walk grade icons should be displayed, the default is true.
 `$display->displayGradesIcon=true;` or false.
+
+Specify if a sidebar should be displayed that links to a page describing the National walking grades, the default is true.
+`$display->displayGradesSidebar=true;` or false.
