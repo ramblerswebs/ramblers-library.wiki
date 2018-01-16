@@ -24,5 +24,4 @@ Possible values of "options":-
 * "top bottom" - display legend above and below map
 
 
-Specify if national walk grades help page sidebar should be displayed, the default is true.
-`$display->displayGradesSidebar=true;` or false.
+`$display->displayGradesSidebar=true;` or false. Specify if a sidebar should be displayed that links to a page describing the National walking grades, the default is true.
