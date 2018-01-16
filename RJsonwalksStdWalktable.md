@@ -33,6 +33,8 @@ The first form displays black text and the second displays white text in the tab
 Specify if national walk grade icons should be displayed, the default is true.
 `$display->displayGradesIcon=true;` or false.
 
+`$display->displayGradesSidebar=true;` or false. Specify if a sidebar should be displayed that links to a page describing the National walking grades, the default is true.
+
 **Advanced options**
 
 `$display->setTableClass("class");`  This can be used if you wish to set up your own css style sheet to format the table. Class is your own class name for the table div, normally blank.
