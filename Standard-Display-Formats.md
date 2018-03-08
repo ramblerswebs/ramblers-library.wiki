@@ -16,6 +16,10 @@ The following standard formats are available
 
 [[RJsonwalksStdWalktable]] - displays an html table with walks
 
+**Email display format**
+
+[[Options for setting the format of how emails are displayed]]
+
 **Map option**
 
 [[RJsonwalksLeafletMapmarker]] - displays the walks on a map (using Leaflet mapping) , you can click on a walk to see basic details and then click on a link to see walks finder page
