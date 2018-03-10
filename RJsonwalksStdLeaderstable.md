@@ -21,3 +21,6 @@ $feed->Display($display);  // display walks information
 **Options**
 `$display->setTableClass("class");` to set the class (format) of the table. class can be set to the form pantonexxx or pantonexxxwhite. Where xxx is a Ramblers pantone colour (e.g.7474). white specifies white text rather than balck. 
 
+**Email display format**
+
+[[Options for setting the format of how emails are displayed]]
