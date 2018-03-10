@@ -35,6 +35,10 @@ Specify if national walk grade icons should be displayed, the default is true.
 
 `$display->displayGradesSidebar=true;` or false. Specify if a sidebar should be displayed that links to a page describing the National walking grades, the default is true.
 
+**Email display format**
+
+[[Options for setting the format of how emails are displayed]]
+
 **Advanced options**
 
 `$display->setTableClass("class");`  This can be used if you wish to set up your own css style sheet to format the table. Class is your own class name for the table div, normally blank.
