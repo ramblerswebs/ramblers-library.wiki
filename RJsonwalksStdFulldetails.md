@@ -57,3 +57,7 @@ Set the `<div>` class for the overall collection of walks
 Set the `<div>` class for each walk
 
 `$display->setWalkClass("class"); `
+
+**Email display format**
+
+[[Options for setting the format of how emails are displayed]]
