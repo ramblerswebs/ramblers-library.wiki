@@ -17,6 +17,6 @@ $feed->Display($display);  // display walks information
 ?>
 ```
 
-**Options**
+**Email display format**
 
-There are no options
+[[Options for setting the format of how emails are displayed]]
