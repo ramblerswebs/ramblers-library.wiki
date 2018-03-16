@@ -1,5 +1,3 @@
-   Coming soon
-
 Many of the different display methods allow you to decide how email addresses should be displayed
 
 The description of the display method should indicate if this is the case. If so then use the syntax below to set the format your require.
