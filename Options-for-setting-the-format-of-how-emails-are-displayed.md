@@ -8,4 +8,4 @@ The description of the display method should indicate if this is the case. If so
 
 `$display->emailDisplayFormat=3;` do not display, no email address will be displayed
 
-`$display->emailDisplayFormat=4;` display as name (at) domain
+`$display->emailDisplayFormat=4;` display as name (at) domain so joe@somewhere.com would become joe (at) somewhere.com
