@@ -20,8 +20,10 @@ $feed->Display($display);
 Possible values of "options":-
 * "top" - display legend above map
 * "bottom" - display legend below map
-* "none" - no not display a legend
+* "none" - do not display a legend
 * "top bottom" - display legend above and below map
 
 
 `$display->displayGradesSidebar=true;` or false. Specify if a sidebar should be displayed that links to a page describing the National walking grades, the default is true.
+
+
