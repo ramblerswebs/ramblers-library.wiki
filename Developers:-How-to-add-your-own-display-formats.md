@@ -2,4 +2,3 @@
 
 [[Class definitions]]
 
-[[Creating a new display format]]
