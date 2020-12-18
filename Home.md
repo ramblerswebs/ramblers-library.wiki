@@ -29,6 +29,5 @@ Using these methods has a number of advantages such as
 
 **[[Web site: Installing the Ramblers Library software]]**
 
-**[[Developers: How to add your own display formats]]**
 
 **[[Ramblers: Group walks and events manager]]**
