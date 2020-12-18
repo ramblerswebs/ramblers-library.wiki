@@ -29,4 +29,3 @@ Using these methods has a number of advantages such as
 
 
 
-**[[Ramblers: Group walks and events manager]]**
