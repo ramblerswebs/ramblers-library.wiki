@@ -8,11 +8,3 @@ We will describe only the standard display formats and any group formats that ha
 
 
 
-## Walks and events
-
-
-
-
-### **Other options **
-
-**[[Users: How to add a list of files to an article/module]]**
